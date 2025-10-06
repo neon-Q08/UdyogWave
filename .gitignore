@@ -1,0 +1,229 @@
+# UdyogWave Project .gitignore
+
+# Operating System Files
+# -----------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# IDE and Editor Files
+# ---------------------
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+.*.swp
+.*.swo
+.*.swn
+Session.vim
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Development Files
+# -----------------
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm/
+
+# Composer (PHP)
+vendor/
+composer.lock
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+
+# Configuration Files (with sensitive data)
+config/database.local.php
+config/config.local.php
+
+# Logs and Databases
+# ------------------
+*.log
+logs/
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary and Cache Files
+# -------------------------
+tmp/
+temp/
+cache/
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# Build and Distribution
+# ----------------------
+dist/
+build/
+*.min.js
+*.min.css
+
+# Backup Files
+# ------------
+*.bak
+*.backup
+*.old
+*.orig
+*-old.*
+*-backup.*
+backup/
+backups/
+
+# Media and Upload Files (Optional - uncomment if needed)
+# --------------------------------------------------------
+# uploads/
+# media/
+# images/uploaded/
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.mp4
+# *.avi
+# *.mov
+# *.pdf
+
+# Project Specific Files
+# ----------------------
+# Temporary development files
+*-new.php
+*-demo.php
+*-test.php
+test/
+tests/
+demo/
+
+# XAMPP/WAMP/MAMP specific
+.htaccess.local
+php_errors.log
+
+# SSL Certificates (for local development)
+*.pem
+*.key
+*.crt
+*.csr
+
+# Documentation build files
+docs/_build/
+docs/.doctrees/
+
+# Coverage reports
+coverage/
+*.cover
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Sensitive Information
+# ---------------------
+# API keys and secrets
+api_keys.txt
+secrets.txt
+passwords.txt
+credentials.json
+auth.json
+
+# Session files
+sessions/
+sess_*
+
+# Payment gateway files
+payment_logs/
+transaction_logs/
+
+# Custom excludes for UdyogWave
+# -----------------------------
+# Exclude compiled assets if you're using preprocessors
+assets/compiled/
+assets/dist/
+
+# Exclude user-uploaded content (optional)
+# user_uploads/
+# profile_pictures/
+
+# Exclude system-generated files
+sitemap.xml.gz
+robots.txt.backup
+
+# Exclude maintenance mode files
+maintenance.html
+.maintenance
+
+# Development notes
+TODO.md
+NOTES.md
+notes.txt
+todo.txt
+
+# End of .gitignore
